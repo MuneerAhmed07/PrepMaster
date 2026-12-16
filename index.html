@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PrepMaster competitive exam MCQs preparation platform">
+  <meta name="theme-color" content="#101b3d">
+  <title>PrepMaster | MCQs Preparation</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" onclick="showHome();return false;"><span class="brand-mark">P</span> PrepMaster</a>
+  <nav>
+    <button class="nav-btn" onclick="showHome()">Home</button>
+    <button class="nav-btn" onclick="showAdmin()">Admin Panel</button>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section id="homePage">
+    <div class="hero">
+      <div><span class="eyebrow light">YOUR EXAM PREPARATION PARTNER</span>
+        <h1>Prepare Smarter.<br>Achieve Your Goals.</h1>
+        <p>Practice MCQs for competitive examinations and improve your knowledge every day.</p>
+        <button class="btn btn-white" onclick="document.getElementById('categorySection').scrollIntoView({behavior:'smooth'})">Explore Categories ↓</button>
+      </div>
+      <div class="hero-art">✦<span>📚</span></div>
+    </div>
+    <section id="categorySection" class="section">
+      <div class="section-head"><div><span class="eyebrow">START LEARNING</span><h2>Explore Categories</h2><p>Choose your examination category.</p></div></div>
+      <div id="categoryGrid" class="grid"></div>
+    </section>
+  </section>
+
+  <section id="subcategoryPage" class="hidden">
+    <button class="back-btn" onclick="showHome()">← Back to Categories</button>
+    <div class="section-head"><div><span class="eyebrow">SELECT YOUR SUBJECT</span><h2 id="subcategoryHeading">Subcategories</h2><p>Choose a collection to practice.</p></div></div>
+    <div id="subcategoryGrid" class="grid"></div>
+  </section>
+
+  <section id="quizPage" class="hidden">
+    <button class="back-btn" onclick="showSubcategories(currentCategoryId)">← Back to Subjects</button>
+    <div class="quiz-top"><div><span class="eyebrow">PRACTICE MODE</span><h2 id="quizHeading">MCQs Practice</h2></div><span id="questionCounter" class="pill"></span></div>
+    <div class="progress"><div id="progressBar"></div></div>
+    <article class="quiz-card">
+      <div id="questionNumber" class="eyebrow"></div><h3 id="questionTitle"></h3>
+      <div id="answerOptions" class="options"></div>
+      <div id="answerExplanation" class="explanation hidden"></div>
+      <div class="quiz-actions"><button class="btn btn-soft" onclick="previousQuestion()">← Previous</button><button class="btn btn-primary" id="nextButton" onclick="nextQuestion()">Next →</button></div>
+    </article>
+    <article id="quizResult" class="result-card hidden"></article>
+  </section>
+
+  <section id="loginPage" class="hidden">
+    <div class="login-card">
+      <div class="login-symbol">🔐</div><span class="eyebrow">RESTRICTED AREA</span><h2>Admin Login</h2>
+      <p>Enter your admin password to manage PrepMaster.</p>
+      <form id="loginForm"><label for="adminPassword">Admin Password</label><input id="adminPassword" type="password" placeholder="Enter password" required autocomplete="current-password"><button class="btn btn-primary full">Login to Dashboard</button></form>
+      <p id="loginMessage" class="error"></p><button class="back-btn" onclick="showHome()">← Back to Home</button>
+    </div>
+  </section>
+
+  <section id="adminPage" class="hidden">
+    <div class="dashboard-head"><div><span class="eyebrow">ADMINISTRATION</span><h2>Admin Dashboard</h2><p>Manage your exam preparation content.</p></div><button class="btn btn-danger" onclick="adminLogout()">Logout</button></div>
+    <div id="dashboardStats" class="stats"></div>
+    <div class="admin-layout">
+      <aside class="sidebar">
+        <button class="side-link active" onclick="openAdminTab('categories',this)">▣ Categories</button>
+        <button class="side-link" onclick="openAdminTab('subcategories',this)">▤ Subcategories</button>
+        <button class="side-link" onclick="openAdminTab('questions',this)">? Manage MCQs</button>
+        <button class="side-link" onclick="openAdminTab('backup',this)">⇧ Backup & JSON</button>
+      </aside>
+      <div id="adminContent" class="admin-content"></div>
+    </div>
+    <div class="notice"><b>How publishing works:</b> Every save stores data in this browser and downloads the updated JSON files. Replace the matching files in your project's <code>data</code> folder, then push the changes to GitHub Pages so all visitors receive the updated content.</div>
+  </section>
+</main>
+<footer>© 2026 PrepMaster. Your journey towards success starts here.</footer>
+<script src="js/storage.js"></script>
+<script src="js/app.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

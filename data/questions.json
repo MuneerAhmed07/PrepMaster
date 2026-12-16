@@ -1,0 +1,54 @@
+[
+  {
+    "id": "q1",
+    "subcategoryId": "sub1",
+    "title": "What is the capital of Pakistan?",
+    "options": [
+      "Lahore",
+      "Islamabad",
+      "Karachi",
+      "Peshawar"
+    ],
+    "correct": 1,
+    "description": "Islamabad is the capital city of Pakistan."
+  },
+  {
+    "id": "q2",
+    "subcategoryId": "sub1",
+    "title": "Which is the largest province of Pakistan by area?",
+    "options": [
+      "Punjab",
+      "Sindh",
+      "Balochistan",
+      "KPK"
+    ],
+    "correct": 2,
+    "description": "Balochistan is the largest province by area."
+  },
+  {
+    "id": "q3",
+    "subcategoryId": "sub2",
+    "title": "Choose the synonym of Abundant.",
+    "options": [
+      "Rare",
+      "Plentiful",
+      "Weak",
+      "Small"
+    ],
+    "correct": 1,
+    "description": "Abundant means plentiful or existing in large quantities."
+  },
+  {
+    "id": "q4",
+    "subcategoryId": "sub3",
+    "title": "Which planet is known as the Red Planet?",
+    "options": [
+      "Venus",
+      "Jupiter",
+      "Mars",
+      "Saturn"
+    ],
+    "correct": 2,
+    "description": "Mars is known as the Red Planet due to its reddish appearance."
+  }
+]

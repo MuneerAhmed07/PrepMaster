@@ -1,0 +1,20 @@
+[
+  {
+    "id": "sub1",
+    "categoryId": "cat1",
+    "name": "FIA General Knowledge",
+    "description": "General knowledge questions"
+  },
+  {
+    "id": "sub2",
+    "categoryId": "cat1",
+    "name": "FIA English MCQs",
+    "description": "English grammar and vocabulary"
+  },
+  {
+    "id": "sub3",
+    "categoryId": "cat2",
+    "name": "PPSC General Knowledge",
+    "description": "General knowledge practice"
+  }
+]

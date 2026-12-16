@@ -1,0 +1,27 @@
+[
+  {
+    "id": "cat1",
+    "name": "FIA",
+    "description": "Federal Investigation Agency preparation"
+  },
+  {
+    "id": "cat2",
+    "name": "PPSC",
+    "description": "Punjab Public Service Commission"
+  },
+  {
+    "id": "cat3",
+    "name": "FPSC",
+    "description": "Federal Public Service Commission"
+  },
+  {
+    "id": "cat4",
+    "name": "NTS",
+    "description": "National Testing Service"
+  },
+  {
+    "id": "cat5",
+    "name": "CSS",
+    "description": "Central Superior Services"
+  }
+]
